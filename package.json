@@ -1,0 +1,16 @@
+{
+  "name": "car-game-3d",
+  "version": "1.0.0",
+  "description": "3D Car Racing Game",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-packager . car-game-3d --platform=win32 --arch=x64 --out=dist"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-packager": "^17.1.2"
+  }
+}
